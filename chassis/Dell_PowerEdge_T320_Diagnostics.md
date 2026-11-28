@@ -111,5 +111,5 @@ Reflash the firmware from the `iDRAC8=>` prompt over TFTP:
 7. Flash the update to the new eMMC `fwu update 84000000` and wait for the process to finish.
 8. Unplug the server and plug it back in.
 9. U-Boot should print `Verify OS Images N-1: CRC32 OK` and boot Linux. The first boot takes about 5 minutes.
-10. Power the host on once so the BIOS gives the service tag back to the iDRAC, then import the licence in the web UI. Without it, firmware updates fail with `LIC501`.
+10. Power the host on once so the BIOS gives the service tag back to the iDRAC, then import the [licence](Dell_PowerEdge_T320_Configuration.md#idrac-licence) in the web UI. Without it, firmware updates fail with `LIC501`.
 11. Update to the same firmware from the web UI. This fills the second firmware slot.

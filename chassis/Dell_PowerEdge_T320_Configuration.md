@@ -18,6 +18,13 @@ The configuration for this model would be as follows:
 | Password      | calvin               |
 | Path          | g12                  |
 
+## iDRAC licence
+
+The iDRAC 7 features depend on the installed licence. The virtual console and virtual media need the Enterprise licence.
+
+[Dell iDRAC 7 Enterprise Steps](https://github.com/tnweaver/Dell-iDRAC-7-Enterprise-Steps) explains how to get Enterprise on 12th generation servers.
+It sets the server service tag to the one of a public Enterprise licence and then imports that licence in the iDRAC.
+
 ## iDRAC Console
 
 ### HTML5
