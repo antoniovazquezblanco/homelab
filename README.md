@@ -13,3 +13,6 @@ Chassis:
 RAID controllers:
 * [Dell PERC H200](raid_controllers/Dell_PERC_H200.md)
 * [Dell PERC H310](raid_controllers/Dell_PERC_H310.md)
+
+Services:
+* [smartd](services/smartd.md)
